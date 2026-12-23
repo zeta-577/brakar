@@ -1,0 +1,3 @@
+{"type":"minecraft:crafting_shaped","pattern":["GBB","A B"," A "],
+ "key":{"G":{"item":"minecraft:gold_ingot"},"B":{"item":"minecraft:bone"},"A":{"item":"minecraft:acacia_log"}},
+ "result":{"id":"brakar:cuerno_sabana","count":1}}
